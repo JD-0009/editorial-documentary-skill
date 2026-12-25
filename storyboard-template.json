@@ -1,0 +1,41 @@
+{
+  "title": "Fictional demonstration — road across a harbor",
+  "duration_seconds": 12,
+  "aspect_ratio": "9:16",
+  "sources": [],
+  "beats": [
+    {
+      "start": 0,
+      "end": 3,
+      "narration": "Imagine a road that disappears beneath a harbor.",
+      "visual": "Original abstract overhead diagram of a fictional harbor",
+      "reason": "Reveal the central visual question immediately",
+      "motion": "Slow push toward the fictional road entrance",
+      "transition": "Direct cut",
+      "source_ids": [],
+      "asset_rights": "Original illustrative diagram, fictional; not a real location"
+    },
+    {
+      "start": 3,
+      "end": 8,
+      "narration": "The road goes below the water, leaving the surface clear.",
+      "visual": "Illustrative cutaway showing road below the water",
+      "reason": "Explain the mechanism",
+      "motion": "Reveal the tunnel only as the narration explains it",
+      "transition": "Match cut",
+      "source_ids": [],
+      "asset_rights": "Original illustrative diagram"
+    },
+    {
+      "start": 8,
+      "end": 12,
+      "narration": "Two routes, one place, on different levels.",
+      "visual": "Wide cutaway showing both levels",
+      "reason": "Resolve the visual question",
+      "motion": "Hold, then end on the completed diagram",
+      "transition": "End",
+      "source_ids": [],
+      "asset_rights": "Original illustrative diagram"
+    }
+  ]
+}
